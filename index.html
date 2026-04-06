@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PENTING | Informasi Darurat</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <div class="alert-icon">🚨</div>
+        <h1>INFORMASI DARURAT</h1>
+        <p class="urgent-text">
+            <strong>MOHON BANTUAN ANDA.</strong><br>
+            Jika Anda memindai tag ini, ini adalah keadaan darurat. Tolong masukkan 9 digit kode yang tertera pada tag untuk melihat kontak keluarga yang bisa segera dihubungi.
+        </p>
+        
+        <input type="text" id="codeInput" maxlength="9" placeholder="MASUKKAN KODE" autocomplete="off" />
+        <br>
+        <button onclick="searchCode()">BUKA DATA DARURAT</button>
+
+        <div id="errorMessage" class="error">KODE SALAH. Mohon periksa kembali kode di tag.</div>
+
+        <div id="result">
+            <div class="warning-banner">MOHON SEGERA HUBUNGI SALAH SATU NOMOR DI BAWAH INI</div>
+            
+            <div class="label">Nama Lengkap</div>
+            <div class="value" id="resName">--</div>
+
+            <div class="label">No. Identitas (KTP)</div>
+            <div class="value" id="resKTP">--</div>
+            
+            <div class="label">Alamat Rumah Darurat</div>
+            <div class="value" id="resAddress">--</div>
+            
+            <div class="label">Kontak Utama (Ayah) 📞</div>
+            <div class="value phone-number" id="resFather">--</div>
+
+            <div class="label">Kontak Alternatif (Ibu/May) 📞</div>
+            <div class="value phone-number" id="resMother">--</div>
+
+            <div class="label">Email</div>
+            <div class="value" id="resEmail">--</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
